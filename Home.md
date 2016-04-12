@@ -23,23 +23,43 @@ If you don't know what to write, or it isn't specified in the swap, I like to he
 + **Pets.**  I have two weird dogs, and weird animal stories are the best.
 + **Hobbies.**  Tell me about what you're working on, what you just completed, or what your favorite project was.
 + **Puns and Clever Jokes.** What fish is made of two sodium molecules?  Two Na fish!  Please nothing blatantly offensive, but it doesn't have to be clean.  I like Bob's Burgers, not Family Guy.
++ **Book and TV Recommendations.** I have Hulu and Netflix, if you have any recommendations!
 
+---
 
 ## Large/Craft Swaps
 
 Honestly I am **not** picky about swaps.  Please do not worry about sending something I will not like, it's not possible!
 
 I do have a few small requests.
+
 + If you send me food, please include a note if it has gluten.  I will not be able to eat it since I am intolerant, but my spouse will, so he can enjoy it for me.  If you send a recipe that calls for wheat, don't worry, I'm a pro at substitutions.
+
 + If you send me something large and made of cloth, let me know if you have a cat.  This is just so I can wash it when it arrives, and so I won't start sneezing without knowing why!
+
 
 I won't be upset or rate down if you send these items and they are not labeled, but it will greatly improve my health and happiness if you label them!
 
+
 I appreciate receiving materials I can use in hobbies and for swaps, like stickers and washi tape samples.  I am not fond of swag, that is, envelopes stuffed with extras that I cannot use.
+
+---
 
 **Phew, now that all those details are done, here is some information about me.**
 
+---
 
-Hello!  My name is Sara.  I live in Ypsilanti, Michigan with two dogs that I love very dearly and a husband that I kinda love as much as the dogs ahah.  I love puzzles, and enjoy playing with my Rubiks Cube, jigsaw puzzles, and taking on complex knitting patterns.  I love art, and my favorite artist is Alphonse Mucha, but I appreciate all artists.
+**Currently Knitting:** [Pfingstrose by Herbert Neibling](http://www.ravelry.com/patterns/library/pfingstrose), 2.5mm needles with Anzula Cloud laceweight.
 
-As you might guess, I love to knit!  I have been knitting since 2006.  I am also an independent teacher, and have been teaching since 2012.  My favorite thing to make is lacework, such as the gossamer Shetland you-can-see-through-it lacework.  I also knit everything else too, including sweaters, scarves, and hats.  Otherwise I am a Jack of All Trades, and I enjoy crochet, sewing, and doodling in my bullet journal. But I always circle back to knitting without fail.
+**Currently Reading:** [The Life-Changing Magic of Tidying Up by Marie Kondo](http://www.amazon.com/The-Life-Changing-Magic-Tidying-Decluttering/dp/1607747308) Essentially, if it makes you happy, keep it.  If it doesn't, say goodbye and part ways.
+
+**Currently Watching:** The Muppets. on Hulu.
+
+
+
+Hello!  My name is Sara.  I live in Ypsilanti, Michigan with two dogs that I love very dearly and a husband that I kinda love as much as the dogs ahahah.  I love puzzles, and enjoy playing with my Rubiks Cube, jigsaw puzzles, and taking on complex knitting patterns.  I love art, and my favorite artist is Alphonse Mucha, but I appreciate all artists.
+
+As you might guess, I love to knit!  I have been knitting since 2006.  I am also an independent teacher, and have been teaching since 2012.  My favorite thing to make is lacework, such as the gossamer Shetland you-can-see-through-it lacework.  I also knit everything else too, including sweaters, scarves, and hats.  Otherwise I am a Jack of All Trades, and I enjoy crochet, sewing, mail art, and doodling in my bullet journal. But I always circle back to knitting without fail.
+
+I'm a big couch potato.  I love to sit and knit and watch new TV series.  My all-time favorites include Steven Universe, Parks and Rec, Avatar the Last Airbender, Bob's Burgers, and The Amazing Race.  The Joy of Painting with Bob Ross is a lot of fun, and very enjoyable to have in the background while I'm working.  Not a TV show but another series/podcast I enjoy is Welcome to Night Vale.  I just got caught up watching Brooklyn Nine-Nine and I'm in love.  Anything witty and humorous I'm sure to enjoy.
+
