@@ -63,9 +63,9 @@ As you might guess, I love to knit!  I have been knitting since 2006.  I am also
 
 I'm a big couch potato.  I love to sit and knit and watch new TV series.  My all-time favorites include Steven Universe, Parks and Rec, Avatar the Last Airbender, Bob's Burgers, and The Amazing Race.  The Joy of Painting with Bob Ross is a lot of fun, and very enjoyable to have in the background while I'm working.  I also enjoy Welcome to Night Vale, which is all kinds of creepy and hilarious and well-written.  I just got caught up watching Brooklyn Nine-Nine and I'm in love.  Anything witty and humorous I'm sure to enjoy.
 
+##ABC's
 
-
-I spotted this on another profile and it's a lovely idea!  These are just a few things I'm going to quick-write, things that I like. :)
+I spotted this in a few other profiles, and it's a great idea!  Here's some quick-log things, which will be added to and expanded (Last update: 4/2/16).
 
 + A- Alpacas, affirmations, amythest
 + B- Books, buddha, birds, baking, bullet journal
@@ -73,19 +73,19 @@ I spotted this on another profile and it's a lovely idea!  These are just a few 
 + D- Dogs!! 
 + E- Elephants, Etsy
 + F- Flowers, Fall
-+ G- Goats
++ G- Goats, geodes
 + H- Hot sauce, house plants
 + I- Incense
 + J- (clever, not offensive) Jokes
-+ K- Knitting!  Kindness
++ K- Knitting, kindness
 + L- Llamas, leaves
-+ M- Mucha!  
++ M- Mucha
 + N- Nature
 + O- October, orchards
 + P- Puppies, which of course, applies to all dogs.  Puns
 + Q- Quilts
-+ R- Rats, recipes!
-+ S- Sheep!
++ R- Rats, recipes
++ S- Sheep
 + T- Tea
 + U- 
 + V- 
@@ -93,5 +93,3 @@ I spotted this on another profile and it's a lovely idea!  These are just a few 
 + X- 
 + Y- 
 + Z- Nothing starts with Z :(
-
-(Okay, I'm drawing blanks, but I will come back to this and make small progress 4/2/16)
