@@ -99,19 +99,19 @@ I spotted this in a few other profiles, and it's a great idea!  Here's some quic
 
 ###Knitting &amp; Crafts
 ![Alt text](http://windless.org/images/sara/pumpkin-ale.png)
-Pumpkin Ale Sweater by Ysolda Teague, 4mm and worsted weight Shepherd's Wool, 2014
+>Pumpkin Ale Sweater by Ysolda Teague, 4mm and worsted weight Shepherd's Wool, 2014
 
 
 ![Alt text](http://windless.org/images/sara/rose.jpg)
-Rose of England by Marianne Kinzel, 2.5mm and lace weight wool, 2008
+>Rose of England by Marianne Kinzel, 2.5mm and lace weight wool, 2008
 
 ![Alt text](http://windless.org/images/sara/tia.png)
-Tia the Rabbit, improv sweater pattern, 5mm and worsted weight Shepherd's Wool, 2015
+>Tia the Rabbit, improv sweater pattern, 5mm and worsted weight Shepherd's Wool, 2015
 
 ![Alt text](http://windless.org/images/sara/senbazuru.png)
-My second Senbazuru, 1,000 origami cranes.  There is a spool of thread in the corner.
+>My second Senbazuru, 1,000 origami cranes.  There is a spool of thread in the corner.
 
 ### Dogs
 
 ![Alt text](http://windless.org/images/sara/dogs.png)
-Bodie and Maggie.  So fluffy!
+>Bodie and Maggie.  So fluffy!
