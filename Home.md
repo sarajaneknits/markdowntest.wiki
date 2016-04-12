@@ -1,3 +1,9 @@
+> #For small creatures such as we, the vastness is bearable only through love.
+
+> *--Carl Sagan*
+
+---
+
 ##Note:
 I certainly do not intend on flaking, but *knock-on-wood* should I find myself in a flaming-toilet-seat-from-space accident on my way to the post box, please forgive me.  If you do not receive your swap from me, let me know.  I will either resend or check the tracking number if it's a larger swap.
 
