@@ -5,17 +5,17 @@ Welcome to the markdowntest wiki!
 
 I love postcards!  Please send naked ~~(Oh la la)~~ (Not in an envelope).  Also, if it is not listed on your profile, please include your city.  I have a fondness for:
 
-+ Unique postcards
++ Unique
 + Humor
 + Location/Tourist
 + Please no advertisements
 
 If you don't know what to write, or it isn't specified in the swap, I like to hear about:
 
-+ Quotes.  Anything that is currently inspiring to you or helps to keep you going.
-+ Food.  Recipes are always nice to receive, it doesn't have to be fancy!
-+ Pets.  I have two weird dogs, and weird dog stories are the best.
-+ Hobbies.  Tell me about what you're working on, what you just completed, or what your favorite project was.
++ **Quotes.**  Anything that is currently inspiring to you or helps to keep you going.
++ **Food.**  Recipes are always nice to receive, it doesn't have to be fancy!
++ **Pets.**  I have two weird dogs, and weird animal stories are the best.
++ **Hobbies.**  Tell me about what you're working on, what you just completed, or what your favorite project was.
 
 
 ## Large/Craft Swaps
