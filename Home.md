@@ -13,6 +13,7 @@ If you don't know what to write, or it isn't specified in the swap, I like to he
 + **Food.**  Recipes are always nice to receive, it doesn't have to be fancy!
 + **Pets.**  I have two weird dogs, and weird animal stories are the best.
 + **Hobbies.**  Tell me about what you're working on, what you just completed, or what your favorite project was.
++ **Puns and Clever Jokes** What fish is made of two sodium molecules?  2 NA fish!  Please nothing blatently offensive, but it doesn't have to be clean.
 
 
 ## Large/Craft Swaps
