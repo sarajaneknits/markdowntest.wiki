@@ -23,7 +23,7 @@ If you don't know what to write, or it isn't specified in the swap, I like to he
 + **Pets.**  I have two weird dogs, and weird animal stories are the best.
 + **Hobbies.**  Tell me about what you're working on, what you just completed, or what your favorite project was.
 + **Puns and Clever Jokes.** What fish is made of two sodium molecules?  Two Na fish!  Please nothing blatantly offensive, but it doesn't have to be clean.  I like Bob's Burgers, not Family Guy.
-+ **Book and TV Recommendations.** I have Hulu and Netflix, if you have any recommendations!
++ **Books, TV, and Music** I have Hulu, Netflix, Spotify, and a nearby bookstore, if you have any recommendations!
 
 ---
 
@@ -61,5 +61,37 @@ Hello!  My name is Sara.  I live in Ypsilanti, Michigan with two dogs that I lov
 
 As you might guess, I love to knit!  I have been knitting since 2006.  I am also an independent teacher, and have been teaching since 2012.  My favorite thing to make is lacework, such as the gossamer Shetland you-can-see-through-it lacework.  I also knit everything else too, including sweaters, scarves, and hats.  Otherwise I am a Jack of All Trades, and I enjoy crochet, sewing, mail art, and doodling in my bullet journal. But I always circle back to knitting without fail.
 
-I'm a big couch potato.  I love to sit and knit and watch new TV series.  My all-time favorites include Steven Universe, Parks and Rec, Avatar the Last Airbender, Bob's Burgers, and The Amazing Race.  The Joy of Painting with Bob Ross is a lot of fun, and very enjoyable to have in the background while I'm working.  Not a TV show but another series/podcast I enjoy is Welcome to Night Vale.  I just got caught up watching Brooklyn Nine-Nine and I'm in love.  Anything witty and humorous I'm sure to enjoy.
+I'm a big couch potato.  I love to sit and knit and watch new TV series.  My all-time favorites include Steven Universe, Parks and Rec, Avatar the Last Airbender, Bob's Burgers, and The Amazing Race.  The Joy of Painting with Bob Ross is a lot of fun, and very enjoyable to have in the background while I'm working.  I also enjoy Welcome to Night Vale, which is all kinds of creepy and hilarious and well-written.  I just got caught up watching Brooklyn Nine-Nine and I'm in love.  Anything witty and humorous I'm sure to enjoy.
 
+
+
+I spotted this on another profile and it's a lovely idea!  These are just a few things I'm going to quick-write, things that I like. :)
+
++ A- Alpacas, affirmations, amythest
++ B- Books, buddha, birds, baking, bullet journal
++ C- Crochet, cooking, cats (even if I'm allergic, they're still cute), candles, coffee
++ D- Dogs!! 
++ E- Elephants, Etsy
++ F- Flowers, Fall
++ G- Goats
++ H- Hot sauce, house plants
++ I- Incense
++ J- (clever, not offensive) Jokes
++ K- Knitting!  Kindness
++ L- Llamas, leaves
++ M- Mucha!  
++ N- Nature
++ O- October, orchards
++ P- Puppies, which of course, applies to all dogs.  Puns
++ Q- Quilts
++ R- Rats, recipes!
++ S- Sheep!
++ T- Tea
++ U- 
++ V- 
++ W- Woods
++ X- 
++ Y- 
++ Z- Nothing starts with Z :(
+
+(Okay, I'm drawing blanks, but I will come back to this and make small progress 4/2/16)
