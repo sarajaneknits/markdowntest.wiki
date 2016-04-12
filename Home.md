@@ -93,3 +93,25 @@ I spotted this in a few other profiles, and it's a great idea!  Here's some quic
 + X- 
 + Y- 
 + Z- Nothing starts with Z :(
+
+
+##Photos
+
+###Knitting &amp; Crafts
+![Alt text](https://drive.google.com/c3079cf3-9806-48dd-9d91-8ae40a900e2f)
+Pumpkin Ale Sweater by Ysolda Teague, 4mm and worsted weight Shepherd's Wool, 2014
+
+
+![Alt text](https://drive.google.com/5a09344c-a82f-47c7-acbd-2af708a7dda0)
+Rose of England by Marianne Kinzel, 2.5mm and lace weight wool, 2008
+
+![Alt text](https://drive.google.com/5a09344c-a82f-47c7-acbd-2af708a7dda0)
+Tia the Rabbit, improv sweater pattern, 5mm and worsted weight Shepherd's Wool, 2015
+
+![Alt text](https://drive.google.com/f70e2af9-c1d5-4cb7-953a-276978da75a2)
+My second Senbazuru, 1,000 origami cranes.  There is a spool of thread in the corner.
+
+### Dogs
+
+![Alt text](blob:https://drive.google.com/343b4833-ec1c-4e30-8006-0ce67124c6b1)
+Bodie and Maggie.  So fluffy!
