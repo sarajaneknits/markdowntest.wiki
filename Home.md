@@ -1,9 +1,6 @@
-Welcome to the markdowntest wiki!
-
-
 ##Postcards
 
-I love postcards!  Please send naked ~~(Oh la la)~~ (Not in an envelope).  Also, if it is not listed on your profile, please include your city.  I have a fondness for:
+I love postcards!  Please send naked ~~(oohlala)~~ (Not in an envelope).  Also, if it is not listed on your profile, please include your city.  I have a fondness for:
 
 + Unique
 + Humor
