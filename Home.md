@@ -113,5 +113,5 @@ My second Senbazuru, 1,000 origami cranes.  There is a spool of thread in the co
 
 ### Dogs
 
-![Alt text](blob:https://drive.google.com/343b4833-ec1c-4e30-8006-0ce67124c6b1)
+![Alt text](blob:https://drive.google.com/343b4833-ec1c-4e30-8006-0ce67124c6b1.png)
 Bodie and Maggie.  So fluffy!
