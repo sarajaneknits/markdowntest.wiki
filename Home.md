@@ -25,10 +25,14 @@ Honestly I am **not** picky about swaps.  Please do not worry about sending some
 
 I do have a few small requests.
 + If you send me food, please include a note if it has gluten.  I will not be able to eat it since I am intolerant, but my spouse will, so he can enjoy it for me.  If you send a recipe that calls for wheat, don't worry, I'm a pro at substitutions.
-+ If you send me a large amount of fabric, let me know if you have a cat.  This is just so I can wash it when it arrives, and so I won't start sneezing without knowing why!
++ If you send me something large and made of cloth, let me know if you have a cat.  This is just so I can wash it when it arrives, and so I won't start sneezing without knowing why!
 
 I won't be upset or rate down if you send these items and they are not labeled, but it will greatly improve my health and happiness if you label them!
 
-I appreciate receiving materials I can use in hobbies and for swaps.  I am not fond of swag, that is, envelopes stuffed with extras that I cannot use.
+I appreciate receiving materials I can use in hobbies and for swaps, like stickers and washi tape samples.  I am not fond of swag, that is, envelopes stuffed with extras that I cannot use.
 
 **Phew, now that all those details are done, here is some information about me.**
+
+
+...Hello!  My name is Sara.  I live in Ypsilanti, Michigan with two dogs that I love very dearly and a husband that I kinda love as much as the dogs ahah.  I love puzzles, and enjoy playing with my Rubiks Cube, jigsaw puzzles, and taking on complex knitting patterns.  I love art, and my favorite artist is Alphonse Mucha, but I appreciate all artists.
+...As you might guess, I love to knit!  I have been knitting since 2006.  I am also an independent teacher, and have been teaching since 2012.  My favorite thing to make is lacework, such as the gossamer Shetland you-can-see-through-it lacework.  I also knit everything else too, including sweaters, scarves, and hats.  Otherwise I am a Jack of All Trades, and I enjoy crochet, sewing, and doodling in my bullet journal. But I always circle back to knitting without fail.
